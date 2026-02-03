@@ -1,0 +1,31 @@
+plate_number,owner_name,state,rto_office,vehicle_type,fuel_type,registration_year,model,engine_number,chassis_number
+TN01AB1234,Rajesh Kumar,Tamil Nadu,Chennai Central,Car,Petrol,2021,Hyundai Creta,ENG123456,CHS987654
+TN09CD5678,Priya Sharma,Tamil Nadu,Coimbatore,Bike,Petrol,2022,Royal Enfield,ENG234567,CHS876543
+TN33EF9012,Arun Prakash,Tamil Nadu,Coimbatore South,Car,Diesel,2020,Toyota Innova,ENG345678,CHS765432
+TN38GH3456,Divya Rajan,Tamil Nadu,Mettupalayam,SUV,Petrol,2023,Mahindra Thar,ENG456789,CHS654321
+TN23IJ7890,Karthik Venkat,Tamil Nadu,Erode,Car,CNG,2021,Maruti Swift,ENG567890,CHS543210
+KA01MN5678,Amit Verma,Karnataka,Bangalore Central,Car,Diesel,2020,Honda City,ENG678901,CHS432109
+KA03OP1234,Sneha Reddy,Karnataka,Bangalore East,Bike,Electric,2023,Ola S1 Pro,ENG789012,CHS321098
+KA05QR5678,Rohan Kumar,Karnataka,Mysore,Car,Petrol,2019,Tata Nexon,ENG890123,CHS210987
+DL8CAB1111,Sunita Singh,Delhi,East Delhi,Car,CNG,2022,Maruti Ertiga,ENG901234,CHS109876
+DL1CDE2222,Rahul Gupta,Delhi,Central Delhi,Bike,Petrol,2021,Bajaj Pulsar,ENG012345,CHS098765
+DL3FGH3333,Neha Kapoor,Delhi,South Delhi,Car,Electric,2023,Tata Tiago EV,ENG123450,CHS987650
+MH02CD7890,Arjun Patil,Maharashtra,Mumbai West,Bike,Petrol,2023,Honda Activa,ENG234561,CHS876541
+MH01IJ4567,Pooja Deshmukh,Maharashtra,Mumbai Central,Car,Diesel,2020,Hyundai Venue,ENG345672,CHS765432
+MH04KL8901,Sanjay Kulkarni,Maharashtra,Pune,SUV,Petrol,2022,Kia Seltos,ENG456783,CHS654323
+MH12MN2345,Anjali Joshi,Maharashtra,Nashik,Car,Petrol,2021,Maruti Baleno,ENG567894,CHS543214
+AP09OP6789,Venkat Reddy,Andhra Pradesh,Hyderabad,Car,Diesel,2019,Volkswagen Polo,ENG678905,CHS432105
+AP28QR0123,Lakshmi Devi,Andhra Pradesh,Visakhapatnam,Bike,Petrol,2022,TVS Apache,ENG789016,CHS321096
+TS07ST4567,Krishna Rao,Telangana,Hyderabad Central,Car,Petrol,2020,Ford Ecosport,ENG890127,CHS210987
+TS09UV8901,Kavya Menon,Telangana,Secunderabad,Car,Electric,2023,MG ZS EV,ENG901238,CHS109878
+GJ01WX2345,Harsh Patel,Gujarat,Ahmedabad,Car,CNG,2021,Hyundai Grand i10,ENG012349,CHS098769
+GJ06YZ6789,Riya Shah,Gujarat,Surat,Bike,Petrol,2022,Yamaha FZ,ENG123460,CHS987660
+RJ14AB0123,Vikram Singh,Rajasthan,Jaipur,SUV,Diesel,2020,Mahindra Scorpio,ENG234571,CHS876551
+RJ01CD4567,Meera Rathore,Rajasthan,Jaipur Central,Car,Petrol,2023,Renault Kwid,ENG345682,CHS765442
+UP32EF8901,Amit Sharma,Uttar Pradesh,Lucknow,Car,Diesel,2019,Maruti Ciaz,ENG456793,CHS654333
+UP16GH2345,Priyanka Verma,Uttar Pradesh,Noida,Bike,Electric,2023,Revolt RV400,ENG567804,CHS543224
+WB01IJ6789,Sourav Das,West Bengal,Kolkata Central,Car,Petrol,2021,Tata Altroz,ENG678915,CHS432115
+WB19KL0123,Ananya Bose,West Bengal,Howrah,Car,CNG,2022,Hyundai Aura,ENG789026,CHS321006
+HR26MN4567,Deepak Hooda,Haryana,Gurgaon,SUV,Diesel,2020,Toyota Fortuner,ENG890137,CHS210997
+HR51OP8901,Simran Kaur,Haryana,Faridabad,Car,Petrol,2023,Nissan Magnite,ENG901248,CHS109888
+PB03QR2345,Gurpreet Singh,Punjab,Chandigarh,Bike,Petrol,2021,Royal Enfield Classic,ENG012359,CHS098779

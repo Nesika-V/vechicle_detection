@@ -1,0 +1,19 @@
+[
+  {
+    "incident_id": "INC1770016965",
+    "timestamp": "2026-02-02 12:52:45",
+    "location": "Trichy, Tamil Nadu - 620001",
+    "google_maps": "https://maps.app.goo.gl/nr8VzE9k1L1c7eH98",
+    "num_vehicles": 2,
+    "vehicles": [
+      {
+        "type": "car",
+        "plate": "UNKNOWN"
+      },
+      {
+        "type": "car",
+        "plate": "UNKNOWN"
+      }
+    ]
+  }
+]
